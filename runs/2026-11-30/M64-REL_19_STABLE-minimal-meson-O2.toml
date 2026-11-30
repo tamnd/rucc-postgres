@@ -1,0 +1,14 @@
+date = "2026-11-30"
+row = "M64"
+pin = "REL_19_STABLE"
+commit = "19588233047f004c8cf9548294cb6091abc045d1"
+config = "minimal"
+system = "meson"
+level = "-O2"
+compiler = "rucc 0.30.11"
+host = "sjc20-cw713-782fc1e3-8a9f-45f6-b7d2-0d1d24b41408-5EABD53B18B1"
+built = true
+failing = []
+
+[counts]
+passed = 1007
