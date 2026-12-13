@@ -1,0 +1,14 @@
+date = "2026-12-13"
+row = "M64"
+pin = "REL_18_6"
+commit = "724edf9bde9d356724ad384a2e196edc3c9f80f7"
+config = "minimal"
+system = "meson"
+level = "-O2"
+compiler = "rucc 0.30.11"
+host = "sjc22-be112-4763c8e1-a4ca-418e-958c-7d3e2e6bea01-F6698FE85B35"
+built = true
+failing = []
+
+[counts]
+passed = 911
