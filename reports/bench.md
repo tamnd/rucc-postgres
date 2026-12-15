@@ -4,6 +4,7 @@ Each number is how many times as long the rucc server took as the gcc one, built
 
 | night | pin | level | rucc | select-only | tpcb-like | analytic | make check |
 |---|---|---|---|---:|---:|---:|---:|
+| 2026-12-15 | REL_18_6 | -O2 | rucc 0.30.11 | 1.03 | 1.06 | 1.01 | 1.07 |
 | 2026-12-14 | REL_18_6 | -O2 | rucc 0.30.11 | 1.08 | 0.97 | 1.02 | 1.02 |
 | 2026-12-13 | REL_18_6 | -O2 | rucc 0.30.11 | 1.07 | 1.08 | 1.08 | 1.10 |
 | 2026-12-12 | REL_18_6 | -O2 | rucc 0.30.11 | 1.08 | 1.12 | 1.07 | 1.07 |
@@ -33,4 +34,3 @@ Each number is how many times as long the rucc server took as the gcc one, built
 | 2026-11-18 | REL_18_6 | -O2 | rucc 0.30.11 | 1.04 | 1.03 | 1.04 | 1.06 |
 | 2026-11-17 | REL_18_6 | -O2 | rucc 0.30.11 | 1.06 | 1.08 | 1.04 | 1.08 |
 | 2026-11-16 | REL_18_6 | -O2 | rucc 0.30.11 | 1.06 | 1.05 | 1.16 | 1.12 |
-| 2026-11-15 | REL_18_6 | -O2 | rucc 0.30.11 | 1.02 | 1.04 | 1.18 | 1.09 |

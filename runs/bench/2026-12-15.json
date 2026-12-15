@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-15",
+  "pin": "REL_18_6",
+  "config": "minimal",
+  "system": "autoconf",
+  "level": "-O2",
+  "gcc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0",
+  "rucc": "rucc 0.30.11",
+  "host": "ip-10-0-134-214",
+  "clients": 4,
+  "scale": 100,
+  "seconds": 30,
+  "scale-factor": 1.0,
+  "ratios": [
+    {
+      "name": "pgbench select-only",
+      "times": 1.034432641621609,
+      "noise": 0.01696159233630012
+    },
+    {
+      "name": "pgbench tpcb-like",
+      "times": 1.0622472496032622,
+      "noise": 0.05246779209841946
+    },
+    {
+      "name": "analytic pricing summary",
+      "times": 0.9669741760677466,
+      "noise": 0.004527838792259681
+    },
+    {
+      "name": "analytic cheapest supplier",
+      "times": 1.000669419544362,
+      "noise": 0.011814007211857665
+    },
+    {
+      "name": "analytic shipping priority",
+      "times": 0.9596055675376953,
+      "noise": 0.04612060054243336
+    },
+    {
+      "name": "analytic order priority",
+      "times": 0.9324771893042556,
+      "noise": 0.068742973340085
+    },
+    {
+      "name": "analytic local supplier volume",
+      "times": 0.9879767199458626,
+      "noise": 0.11616674731567413
+    },
+    {
+      "name": "analytic revenue change",
+      "times": 1.0409997287636001,
+      "noise": 0.094847873468782
+    },
+    {
+      "name": "analytic volume shipping",
+      "times": 0.9768197727566281,
+      "noise": 0.037281151055951305
+    },
+    {
+      "name": "analytic product type profit",
+      "times": 0.9757455409827176,
+      "noise": 0.027532032993940882
+    },
+    {
+      "name": "analytic returned items",
+      "times": 1.0711141607973895,
+      "noise": 0.005428781434009251
+    },
+    {
+      "name": "analytic important stock",
+      "times": 0.9723263835525314,
+      "noise": 0.0614422615071792
+    },
+    {
+      "name": "analytic shipping modes",
+      "times": 1.1990377116477127,
+      "noise": 0.012548498827994026
+    },
+    {
+      "name": "analytic customer distribution",
+      "times": 0.9970654507917467,
+      "noise": 0.06326920340141706
+    },
+    {
+      "name": "analytic promotion effect",
+      "times": 1.0268997084241085,
+      "noise": 0.05338429933852608
+    },
+    {
+      "name": "analytic top supplier",
+      "times": 0.9777174017858008,
+      "noise": 0.040710507774720156
+    },
+    {
+      "name": "analytic parts and suppliers",
+      "times": 1.0727670098497757,
+      "noise": 0.013493067296940867
+    },
+    {
+      "name": "analytic small quantity orders",
+      "times": 0.890004969542198,
+      "noise": 0.13279193101906542
+    },
+    {
+      "name": "analytic large volume customers",
+      "times": 1.0193360558956401,
+      "noise": 0.006490192184301143
+    },
+    {
+      "name": "analytic discounted revenue",
+      "times": 1.1149141998481829,
+      "noise": 0.14112192960911565
+    },
+    {
+      "name": "analytic late suppliers",
+      "times": 1.1025567445664974,
+      "noise": 0.013579492335019861
+    },
+    {
+      "name": "regression suite",
+      "times": 1.0718015530808287,
+      "noise": 0.012781189491394375
+    },
+    {
+      "name": "analytic geometric mean",
+      "times": 1.0126328427156341,
+      "noise": 0.0
+    }
+  ],
+  "missing": [
+    "analytic market share: the two servers planned the query differently"
+  ]
+}
